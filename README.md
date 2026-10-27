@@ -6,6 +6,8 @@ I believe the next wave of useful software won't come from training bigger model
 
 Currently building [QuartzUnit](https://github.com/QuartzUnit): composable Python tools that let AI agents collect, extract, search, and monitor data — entirely locally.
 
+**Contact:** nillwithk343@gmail.com
+
 ---
 
 ## Currently Working On
