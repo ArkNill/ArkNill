@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ## About
 
 Backend engineer with 6+ years building data-intensive systems — SQL-native tuning across **6 heterogeneous databases** (PostgreSQL, Oracle, MariaDB, MSSQL, DB2, Netezza), full-stack from backend to mobile, and now building AI service pipelines end-to-end.
@@ -99,7 +101,7 @@ llm-relay started when I discovered that Claude Code had [undocumented cache bug
 | [llm-relay](https://github.com/QuartzUnit/llm-relay) | LLM API proxy + session diagnostics + multi-CLI orchestration | [![PyPI](https://img.shields.io/pypi/v/llm-relay?style=flat-square)](https://pypi.org/project/llm-relay/) | 262 |
 | [tokpress](https://github.com/QuartzUnit/tokpress) | Intelligent tool output compression for AI agents | [![PyPI](https://img.shields.io/pypi/v/tokpress?style=flat-square)](https://pypi.org/project/tokpress/) | 87 |
 
-**1,308 tests** across 12 packages · Open-source (MIT / Apache-2.0) · Korean + English documentation
+**1,308 tests** across 12 packages · Source-available ([MITNC-1.0](LICENSE)) · Korean + English documentation
 
 ### Showcase
 
@@ -133,7 +135,7 @@ Architecture deep-dives with quantifiable results and honest failure analysis:
 | | |
 |---|---|
 | **6** | Database engines tuned in production (PostgreSQL, Oracle, MariaDB, MSSQL, DB2, Netezza) |
-| **12** | Open-source Python packages on PyPI |
+| **12** | Python packages on PyPI (MITNC-1.0) |
 | **1,308** | Tests across the QuartzUnit ecosystem |
 | **444** | Curated, verified RSS feeds in the feedkit catalog |
 | **800K+** | Quality articles collected across 115 domains |
@@ -180,3 +182,7 @@ Architecture deep-dives with quantifiable results and honest failure analysis:
 ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT + No Claude)
